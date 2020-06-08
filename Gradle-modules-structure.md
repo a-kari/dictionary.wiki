@@ -1,1 +1,1 @@
-![Gradle modules structure](https://i.imgur.com/HkSUtS8.png)
+[![Gradle modules structure](https://i.imgur.com/HkSUtS8.png)](https://i.imgur.com/HkSUtS8.png)
