@@ -1,1 +1,1 @@
-[![Gradle modules structure](https://i.imgur.com/HkSUtS8.png)](https://i.imgur.com/HkSUtS8.png)
+[![Gradle modules structure](https://user-images.githubusercontent.com/31964210/85998279-6855c400-ba2c-11ea-99ca-81e7c6c5c7f8.png)](https://user-images.githubusercontent.com/31964210/85998279-6855c400-ba2c-11ea-99ca-81e7c6c5c7f8.png)
