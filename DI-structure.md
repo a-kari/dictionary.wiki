@@ -1,1 +1,1 @@
-[![DI structure](https://i.imgur.com/tiZTTpY.png)](https://i.imgur.com/tiZTTpY.png)
+[![DI structure](https://user-images.githubusercontent.com/31964210/85998274-668c0080-ba2c-11ea-9d26-65977a75e022.png)](https://user-images.githubusercontent.com/31964210/85998274-668c0080-ba2c-11ea-9d26-65977a75e022.png)
